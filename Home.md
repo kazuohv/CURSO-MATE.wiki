@@ -1,4 +1,4 @@
-**Curso de cálculo diferencial/Matemática 2**
+**CURSO-MATEMÁTICAS-PUCP**
 
 ***
 

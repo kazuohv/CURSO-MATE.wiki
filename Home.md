@@ -10,7 +10,7 @@ Cabe destacar que en el repositorio habrán temas adicionales que talvez no se a
 **Temario**
 ----
 1 Limites 
- > [1.1 Idea Intuitiva](https://docs.google.com/forms/d/117z4EP3AJrqWFAbhni1WjI5MMxHeURdeE3mjTnZ44ZQ/edit#responses)
+ > [1.1 Idea Intuitiva](https://github.com/kazuohv/CURSO-MATE/wiki/Limites)
 
 > [1.2Limites Laterales](https://docs.google.com/forms/d/117z4EP3AJrqWFAbhni1WjI5MMxHeURdeE3mjTnZ44ZQ/edit#responses)
 

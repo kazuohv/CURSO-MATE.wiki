@@ -1,1 +1,0 @@
-Los valores cercanos de una función vienen definidos por el límite
